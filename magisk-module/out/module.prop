@@ -1,0 +1,6 @@
+id=mapsguard
+name=MapsGuard
+version=v1.0
+versionCode=1
+author=iFilter
+description=Zygisk module to filter /proc/self/maps from Xposed/LSPosed/Riru/Zygisk traces
